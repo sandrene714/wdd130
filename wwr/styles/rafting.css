@@ -381,3 +381,716 @@ nav a:hover {
     }
 
 }
+
+.home-hero {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.home-hero img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.home-hero h1 {
+    position: absolute;
+    top: 35%;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 24px;
+    background-color: rgba(6, 70, 99, 0.95);
+    color: #ffffff;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.home-action-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 24px 0;
+}
+
+.newsletter {
+    padding: 24px;
+    background-color: #f4f7f8;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    color: #1c2541;
+}
+
+.newsletter h2 {
+    color: #064663;
+    margin-bottom: 16px;
+}
+
+.newsletter form {
+    display: grid;
+    gap: 12px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 16px 0 0;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+}
+
+.newsletter label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    color: #1c2541;
+}
+
+.newsletter input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777777;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    background-color: #ffffff;
+    color: #1c2541;
+}
+
+.newsletter button {
+    width: 100%;
+    padding: 12px;
+    margin: 0;
+    border: none;
+    border-radius: 4px;
+    background-color: #064663;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background-color: #1c2541;
+}
+
+.home-cta,
+.trips-cta {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 32px 24px;
+    background-color: #1c2541;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.home-cta h2,
+.trips-cta h2 {
+    color: #ffffff;
+    margin: 0;
+}
+
+.home-cta p,
+.trips-cta p {
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 14px 24px;
+    background-color: #f4d35e;
+    color: #1c2541;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.cta-button:hover {
+    background-color: #5bc0be;
+    color: #1c2541;
+}
+
+/* Home Page Purpose and Offerings */
+
+.home-offerings {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 32px 0;
+}
+
+.offering-card {
+    background-color: #f4f7f8;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    overflow: hidden;
+    color: #1c2541;
+}
+
+.offering-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.offering-card h2 {
+    padding: 16px 16px 0;
+    color: #064663;
+    text-align: center;
+}
+
+.offering-card p {
+    padding: 16px;
+    line-height: 1.6;
+}
+
+/* Trips Page Introduction */
+
+.trips-intro {
+    padding: 32px 16px;
+    text-align: center;
+}
+
+.trips-intro h1 {
+    position: static;
+    width: auto;
+    padding: 0;
+    background-color: transparent;
+    color: #064663;
+    font-size: 2rem;
+    margin-bottom: 16px;
+}
+
+.trips-intro p {
+    color: #1c2541;
+    line-height: 1.6;
+}
+
+.trips-cta {
+    margin-bottom: 32px;
+}
+
+/* Featured Trips Grid */
+
+.trip-section {
+    margin: 32px 0;
+}
+
+.trip-section h2 {
+    color: #064663;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.trip-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f7f8;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    overflow: hidden;
+    color: #1c2541;
+}
+
+.trip-card img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.trip-content {
+    padding: 16px;
+}
+
+.trip-content h3 {
+    color: #064663;
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.trip-content p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+/* Trips Comparison Table */
+
+.trip-table-section {
+    margin: 32px 0;
+}
+
+.trip-table-section h2 {
+    color: #064663;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.trip-table-section table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    color: #1c2541;
+}
+
+.trip-table-section caption {
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #064663;
+}
+
+.trip-table-section th,
+.trip-table-section td {
+    padding: 14px 10px;
+    border: 1px solid #aaaaaa;
+    text-align: center;
+}
+
+.trip-table-section thead {
+    background-color: #064663;
+    color: #ffffff;
+}
+
+.trip-table-section tbody tr:nth-child(even) {
+    background-color: #e8f4f4;
+}
+
+.trip-table-section tbody tr:hover {
+    background-color: #d9eeee;
+}
+
+.trip-table-section p {
+    margin-top: 16px;
+    text-align: center;
+    color: #1c2541;
+    line-height: 1.6;
+}
+
+/* Keyboard Accessibility */
+
+.home-page a:focus-visible,
+.trips-page a:focus-visible,
+.newsletter input:focus-visible,
+.newsletter button:focus-visible {
+    outline: 3px solid #064663;
+    outline-offset: 4px;
+}
+
+.home-cta a:focus-visible,
+.trips-cta a:focus-visible {
+    outline-color: #ffffff;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+    .trip-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-hero img {
+        height: 300px;
+    }
+
+    .home-hero h1 {
+        font-size: 1.6rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .home-action-grid,
+    .home-offerings,
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-hero img {
+        height: 280px;
+    }
+
+    .home-hero h1 {
+        font-size: 1.3rem;
+        padding: 16px;
+    }
+
+    .trips-intro h1 {
+        font-size: 1.6rem;
+    }
+
+    .trip-card img {
+        height: 220px;
+    }
+
+    .trip-table-section th,
+    .trip-table-section td {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Header Navigation Spacing */
+
+header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 10px 5px;
+}
+
+header nav a:hover {
+    color: #f4d35e;
+}
+
+/* Improved Homepage Hero Design */
+
+.home-hero {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Improved Homepage Hero Design */
+
+.home-hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.home-hero img {
+    display: block;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.home-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.05),
+            rgba(0, 0, 0, 0.9));
+}
+
+.home-hero .hero-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    padding: 40px 24px;
+    text-align: center;
+}
+
+.home-hero .hero-content p {
+    color: var(--accent2-color);
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin: 0;
+    padding: 0;
+}
+
+.home-hero h1 {
+    position: absolute;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    color: #ffffff;
+    font-size: 2.8rem;
+    line-height: 1.2;
+    text-align: center;
+    text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.7);
+}
+
+.home-hero .hero-content h1 {
+    position: relative;
+    max-width: 740px;
+}
+
+/* Responsive Hero and Navigation */
+
+@media screen and (max-width: 600px) {
+    .home-hero img {
+        height: 350px;
+    }
+
+    .home-hero .hero-content {
+        padding: 30px 16px;
+    }
+
+    .home-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .home-hero .hero-content p {
+        font-size: 0.8rem;
+        letter-spacing: 2px;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+
+.contact-page .company-information {
+    text-align: center;
+    padding: 24px 16px;
+}
+
+.contact-page .company-information h1 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.contact-page .company-information p {
+    margin: 2px 0;
+    padding: 0;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Map and Contact Form Layout */
+
+.contact-page .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+    margin: 16px;
+}
+
+/* Google Map */
+
+.contact-page .contact-map {
+    min-width: 0;
+}
+
+.contact-page .contact-map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+    border: none;
+    border-radius: 6px;
+}
+
+/* Contact Form */
+
+.contact-page .contact-form {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background-color: #f4f7f8;
+}
+
+.contact-page .form-item {
+    margin-bottom: 12px;
+    gap: 6px;
+}
+
+.contact-page .inline-field {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-page .contact-form label {
+    font-size: 0.9rem;
+    color: var(--accent1-color);
+}
+
+.contact-page .contact-form input[type="text"],
+.contact-page .contact-form input[type="email"],
+.contact-page .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #777777;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: var(--accent1-color);
+    font: inherit;
+}
+
+/* Message Purpose */
+
+.contact-page .message-purpose {
+    border: none;
+    padding: 0;
+    margin: 16px 0;
+}
+
+.contact-page .message-purpose legend {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.contact-page .message-purpose label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.contact-page input[type="radio"],
+.contact-page input[type="checkbox"] {
+    accent-color: var(--primary-color);
+}
+
+/* Newsletter Checkbox */
+
+.contact-page .contact-subscribe {
+    margin: 12px 0;
+}
+
+.contact-page .contact-subscribe label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.contact-page .contact-subscribe input {
+    margin-top: 5px;
+}
+
+/* Submit Button */
+
+.contact-page .contact-form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-page .contact-form button:hover {
+    background-color: var(--accent1-color);
+}
+
+/* Employee Section */
+
+.contact-page .employee-section {
+    margin: 32px 16px;
+    padding: 24px 16px;
+    background-color: #f4f7f8;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+.contact-page .employee-section h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 24px;
+}
+
+.contact-page .employee-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.contact-page .employee-gallery figure {
+    margin: 0;
+    text-align: center;
+}
+
+.contact-page .employee-gallery img {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: 160px;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 6px;
+}
+
+.contact-page .employee-gallery figcaption {
+    padding: 10px 0;
+    font-size: 0.9rem;
+}
+
+.contact-page .employee-gallery figcaption p {
+    margin: 0;
+    padding: 0;
+}
+
+/* Keyboard Accessibility */
+
+.contact-page input:focus-visible,
+.contact-page textarea:focus-visible,
+.contact-page button:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+/* Responsive Contact Page */
+
+@media screen and (max-width: 700px) {
+
+    .contact-page .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-page .contact-map iframe {
+        height: 300px;
+        min-height: 300px;
+    }
+
+    .contact-page .company-information h1 {
+        font-size: 1.6rem;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .contact-page .employee-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-page .inline-field {
+        grid-template-columns: 1fr;
+    }
+}

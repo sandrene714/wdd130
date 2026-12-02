@@ -1,196 +1,130 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description" content="Contact Splash White Water Rafting for information about our rafting adventures, reservations, and services. Meet our team and send us a message.">
-
     <meta name="author" content="Sandrene Haughton">
-
     <title>Contact Us | Splash White Water Rafting</title>
-
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
 
     <header>
-
-        <img src="images/z-splash.png" alt="Splash White Water Rafting Logo">
+        <img src="images/logo.png" alt="Splash White Water Rafting Logo">
 
         <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="trips.html">Trips</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
         </nav>
-
     </header>
 
-    <main>
+    <main class="contact-page">
 
-        <h1>Contact Us</h1>
+        <div class="company-information">
+            <h1>Splash White Water Rafting</h1>
+            <p>Kingston, Jamaica</p>
+            <p>+1 (876) 555-0123</p>
+            <p>info@splashwhitewaterrafting.com</p>
+        </div>
 
-        <section class="contact-information">
+        <div class="contact-grid">
 
-            <h2>Get in Touch With Us</h2>
-
-            <div class="contact-details">
-
-                <div class="contact-info">
-
-                    <h3>Our Contact Information</h3>
-
-                    <p>
-                    <p><strong>Address:</strong> Kingston, Jamaica</p>
-
-                    <p>
-                        <strong>Phone:</strong>
-                        +1 (876) 555-0123
-                    </p>
-
-                    <p>
-                        <strong>Email:</strong>
-                        info@splashwhitewaterrafting.com
-                    </p>
-
-                </div>
-
-                <div class="contact-map">
-
-                    <h3>Find Us</h3>
-
-                    <iframe src="https://www.google.com/maps?q=Kingston+Jamaica&output=embed" width="600" height="300" title="Map showing Kingston, Jamaica" loading="lazy" allowfullscreen>
-                    </iframe>
-
-                </div>
-
+            <div class="contact-map">
+                <iframe src="https://www.google.com/maps?q=Kingston+Jamaica&output=embed" width="600" height="450" title="Map showing Kingston, Jamaica" loading="lazy" allowfullscreen>
+                </iframe>
             </div>
 
-        </section>
+            <form action="#" method="get" class="contact-form">
+
+                <div class="form-item inline-field">
+                    <label for="fullname">Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Full Name" required>
+                </div>
+
+                <div class="form-item inline-field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Email Address" required>
+                </div>
+
+                <fieldset class="message-purpose">
+
+                    <legend>Message Purpose</legend>
+
+                    <label for="general">
+                        <input type="radio" id="general" name="purpose" value="general-inquiry" required>
+                        General Inquiry
+                    </label>
+
+                    <label for="reservation">
+                        <input type="radio" id="reservation" name="purpose" value="reservation-question">
+                        Reservation Question
+                    </label>
+
+                    <label for="suggestion">
+                        <input type="radio" id="suggestion" name="purpose" value="website-suggestion">
+                        Website Suggestion
+                    </label>
+
+                </fieldset>
+
+                <div class="form-item">
+                    <label for="message">Message</label>
+
+                    <textarea id="message" name="message" rows="5" placeholder="Type here" required></textarea>
+                </div>
+
+                <div class="contact-subscribe">
+                    <label for="subscribe">
+                        <input type="checkbox" id="subscribe" name="subscribe">
+                        Please subscribe me to the monthly newsletter
+                    </label>
+                </div>
+
+                <button type="submit">Get in Touch!</button>
+
+            </form>
+
+        </div>
 
         <section class="employee-section">
 
-            <h2>Meet Our Team</h2>
+            <h2>We Are Here to Serve You</h2>
 
             <div class="employee-gallery">
 
                 <figure>
-
                     <img src="images/employee1.jpg" alt="Michael Brown enjoying a white water rafting adventure">
 
                     <figcaption>
                         <strong>Michael Brown</strong>
                         <p>Company Manager</p>
                     </figcaption>
-
                 </figure>
 
                 <figure>
-
                     <img src="images/employee2.jpg" alt="Sarah Johnson participating in a rafting adventure">
 
                     <figcaption>
                         <strong>Sarah Johnson</strong>
                         <p>Head Rafting Guide</p>
                     </figcaption>
-
                 </figure>
 
                 <figure>
-
                     <img src="images/employee3.jpg" alt="David Williams participating in a river adventure">
 
                     <figcaption>
                         <strong>David Williams</strong>
                         <p>Customer Service Representative</p>
                     </figcaption>
-
                 </figure>
 
             </div>
-
-        </section>
-
-        <section class="contact-form-section">
-
-            <h2>Send Us a Message</h2>
-
-            <form action="#" method="get" class="contact-form">
-
-                <div class="form-item">
-
-                    <label for="fullname">Full Name:</label>
-
-                    <input type="text" id="fullname" name="fullname" required>
-
-                </div>
-
-                <div class="form-item">
-
-                    <label for="email">Email Address:</label>
-
-                    <input type="email" id="email" name="email" required>
-
-                </div>
-
-                <fieldset>
-
-                    <legend>Purpose of Message:</legend>
-
-                    <label for="general">
-
-                        <input type="radio" id="general" name="purpose" value="general-inquiry" required>
-
-                        General Inquiry
-
-                    </label>
-
-                    <label for="reservation">
-
-                        <input type="radio" id="reservation" name="purpose" value="reservation-question">
-
-                        Reservation Question
-
-                    </label>
-
-                    <label for="suggestion">
-
-                        <input type="radio" id="suggestion" name="purpose" value="website-suggestion">
-
-                        Website Suggestion
-
-                    </label>
-
-                </fieldset>
-
-                <div class="form-item">
-
-                    <label for="message">Message:</label>
-
-                    <textarea id="message" name="message" rows="6" required></textarea>
-
-                </div>
-
-                <div class="newsletter">
-
-                    <label for="subscribe">
-
-                        <input type="checkbox" id="subscribe" name="subscribe">
-
-                        Please subscribe me to the monthly newsletter
-
-                    </label>
-
-                </div>
-
-                <button type="submit">Send Message</button>
-
-            </form>
 
         </section>
 
