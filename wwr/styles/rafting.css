@@ -740,6 +740,14 @@ footer p {
     outline-offset: 3px;
 }
 
+/* Home hero text boxes (combined rule; colors are set in the rules above) */
+.home-hero .hero-content p,
+.home-hero .hero-content h1 {
+    background-color: var(--accent1-color);
+    padding: 10px 16px;
+    border-radius: 4px;
+}
+
 @media screen and (max-width: 768px) {
     .trip-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -843,19 +851,4 @@ footer p {
     .contact-page .inline-field {
         grid-template-columns: 1fr;
     }
-}
-
-.home-hero .hero-content p,
-.home-hero .hero-content h1 {
-    background-color: var(--accent1-color);
-    padding: 10px 16px;
-    border-radius: 4px;
-}
-
-.home-hero .hero-content p {
-    color: var(--accent2-color);
-}
-
-.home-hero .hero-content h1 {
-    color: var(--white);
 }
