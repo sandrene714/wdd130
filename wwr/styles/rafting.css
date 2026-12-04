@@ -13,10 +13,10 @@
     --hover-color: #5bc0be;
     --table-stripe: #e8f4f4;
     --table-hover: #d9eeee;
-    --hero-overlay: rgba(255, 255, 255, 0.9);
-    --shadow-color: rgba(0, 0, 0, 0.7);
-    --gradient-start: rgba(0, 0, 0, 0.05);
-    --gradient-end: rgba(0, 0, 0, 0.9);
+    --hero-overlay: #ffffffe6;
+    --shadow-color: #000000b3;
+    --gradient-start: #0000000d;
+    --gradient-end: #000000e6;
 }
 
 * {
@@ -371,7 +371,7 @@ footer p {
     width: 100%;
     margin: 0;
     padding: 0;
-    background: transparent;
+    background: #ffffff00;
     color: var(--white);
     font-size: 2.8rem;
     line-height: 1.2;
@@ -407,7 +407,7 @@ footer p {
     margin: 16px 0 0;
     padding: 0;
     border: none;
-    background-color: transparent;
+    background-color: #ffffff00;
 }
 
 .newsletter label {
@@ -489,7 +489,7 @@ footer p {
     position: static;
     width: auto;
     padding: 0;
-    background-color: transparent;
+    background-color: #ffffff00;
     font-size: 2rem;
     margin-bottom: 16px;
 }
